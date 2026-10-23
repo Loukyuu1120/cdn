@@ -1,0 +1,5 @@
+# Generated from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list
+# Refreshed: 2026-10-24T01:29:59+08:00
+# Entries: 2
+USER-AGENT,Argo*
+PROCESS-NAME,com.netflix.mediaclient

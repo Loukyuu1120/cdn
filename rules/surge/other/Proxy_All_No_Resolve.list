@@ -1,0 +1,9 @@
+# Generated from https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Proxy/Proxy_All_No_Resolve.list
+# Refreshed: 2026-10-24T01:29:59+08:00
+# Entries: 6
+USER-AGENT,Duolingo*
+USER-AGENT,PayPal*
+USER-AGENT,Roam*
+USER-AGENT,WhatsApp*
+USER-AGENT,battleroyale*
+USER-AGENT,hearthstone*

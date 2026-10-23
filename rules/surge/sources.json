@@ -1,0 +1,444 @@
+{
+  "base_url": "https://raw.githubusercontent.com/Loukyuu1120/cdn/main/rules/surge/",
+  "sources": [
+    {
+      "name": "inline-early",
+      "source": "custom:inline-early",
+      "policy": "DIRECT",
+      "no_resolve": true,
+      "inline": "DOMAIN-SUFFIX,riotcdn.net\nDOMAIN-SUFFIX,lajidui.top"
+    },
+    {
+      "name": "Blizzard",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Blizzard/Blizzard.list",
+      "policy": "DIRECT",
+      "no_resolve": true
+    },
+    {
+      "name": "Claude-Surge-Domain",
+      "source": "custom:Claude-Surge-Domain",
+      "policy": "🤖 OpenAI",
+      "no_resolve": true,
+      "inline": "# 核心域名（DOMAIN-SUFFIX 已覆盖所有 *.anthropic.com 子域名）\nDOMAIN-SUFFIX,anthropic.com\nDOMAIN-SUFFIX,claude.ai\nDOMAIN-SUFFIX,claude.com\nDOMAIN-SUFFIX,clau.de\nDOMAIN-SUFFIX,claudemcpclient.com\nDOMAIN-SUFFIX,claudemcpcontent.com\nDOMAIN-SUFFIX,claudeusercontent.com\n\n# CDN 和静态资源\nDOMAIN,servd-anthropic-website.b-cdn.net\nDOMAIN,anthropic.com.cdn.cloudflare.net\n\n# 认证 / 内容\nDOMAIN,anthropic.auth0.com\nDOMAIN,anthropic-com.ghost.io\n\n# 监控和遥测\nDOMAIN-SUFFIX,sentry.io\nDOMAIN-SUFFIX,statsigapi.net\nDOMAIN,browser-intake-us5-datadoghq.com\nDOMAIN-KEYWORD,datadog\nDOMAIN-KEYWORD,sift\n\n# 客服 / 第三方 widget\nDOMAIN-SUFFIX,intercom.io\nDOMAIN-SUFFIX,intercomcdn.com\nDOMAIN,cdn.usefathom.com\n",
+      "drop": [
+        "DOMAIN-SUFFIX,sentry.io",
+        "DOMAIN-SUFFIX,statsigapi.net",
+        "DOMAIN-KEYWORD,datadog",
+        "DOMAIN-KEYWORD,sift",
+        "DOMAIN-SUFFIX,intercom.io",
+        "DOMAIN-SUFFIX,intercomcdn.com"
+      ]
+    },
+    {
+      "name": "Claude-Current",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic",
+      "format": "v2fly",
+      "policy": "🤖 OpenAI",
+      "no_resolve": true
+    },
+    {
+      "name": "SteamCN",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/SteamCN/SteamCN.list",
+      "policy": "DIRECT",
+      "no_resolve": true,
+      "add": [
+        "DOMAIN-SUFFIX,steamstatic.com",
+        "DOMAIN-SUFFIX,test.steampowered.com"
+      ]
+    },
+    {
+      "name": "inline-flower",
+      "source": "custom:inline-flower",
+      "policy": "🌸",
+      "no_resolve": true,
+      "inline": "DOMAIN-SUFFIX,lmarena.ai\nDOMAIN-SUFFIX,cursor.sh"
+    },
+    {
+      "name": "self-reject",
+      "source": "custom:self-reject",
+      "policy": "⛔️ 禁止访问",
+      "no_resolve": false,
+      "inline": "\nDOMAIN-SUFFIX,listary.net\nDOMAIN-SUFFIX,listary.com"
+    },
+    {
+      "name": "self-direct",
+      "source": "custom:self-direct",
+      "policy": "🎯 全球直连",
+      "no_resolve": false,
+      "inline": "IP-CIDR,149.104.12.86/32,no-resolve\nDOMAIN-SUFFIX,snapcraftcontent.com\nDOMAIN,ap-cn01.emby.bangumi.ca\nDOMAIN,cdn.2580852.xyz\nDOMAIN-SUFFIX,dandanplay.net\nDOMAIN,hmian.sharepoint.com\nDOMAIN,light-slit.akamaized.net\nDOMAIN-SUFFIX,zenithgrid.co\nIP-CIDR,154.219.98.61/32,no-resolve\n\nDOMAIN-SUFFIX,nxonearth.com\nIP-CIDR,154.193.217.65/32,no-resolve\nIP-CIDR,161.129.35.81/32,no-resolve"
+    },
+    {
+      "name": "self-proxy",
+      "source": "custom:self-proxy",
+      "policy": "🔰 节点选择",
+      "no_resolve": false,
+      "inline": "DOMAIN,dash.anisaga.tv\nDOMAIN-SUFFIX,macked.app\nDOMAIN,global-endpoint.anisaga.tv\n"
+    },
+    {
+      "name": "self-jp",
+      "source": "custom:self-jp",
+      "policy": "🇯🇵 日本节点",
+      "no_resolve": false,
+      "inline": "DOMAIN-SUFFIX,playstove.com\nDOMAIN-SUFFIX,dlsite.com\nDOMAIN-SUFFIX,dlsite.jp\n\n\nDOMAIN-SUFFIX,dmm.co.jp\nDOMAIN,clientstream.launchdarkly.com\nDOMAIN-SUFFIX,dlsite.com"
+    },
+    {
+      "name": "self-hk",
+      "source": "custom:self-hk",
+      "policy": "🇭🇰 香港节点",
+      "no_resolve": false,
+      "inline": "DOMAIN-SUFFIX,playstove.com\nDOMAIN-SUFFIX,dlsite.com\nDOMAIN-SUFFIX,dlsite.jp\n"
+    },
+    {
+      "name": "self-us",
+      "source": "custom:self-us",
+      "policy": "🇺🇸 美国节点",
+      "no_resolve": false,
+      "inline": "DOMAIN-SUFFIX,firestore.googleapis.com\nDOMAIN-SUFFIX,cursor.com\nDOMAIN-SUFFIX,cursor.sh\nDOMAIN-SUFFIX,arc.net\nDOMAIN-SUFFIX,zed.dev\nDOMAIN-SUFFIX,soutubot.moe\n"
+    },
+    {
+      "name": "self-tw",
+      "source": "custom:self-tw",
+      "policy": "🇨🇳 台湾节点",
+      "no_resolve": false,
+      "inline": ""
+    },
+    {
+      "name": "self-sg",
+      "source": "custom:self-sg",
+      "policy": "🇸🇬 新加坡节点",
+      "no_resolve": false,
+      "inline": ""
+    },
+    {
+      "name": "self-au",
+      "source": "custom:self-au",
+      "policy": "🇦🇺 澳节点",
+      "no_resolve": false,
+      "inline": "\nDOMAIN-SUFFIX,fc2ppvdb.com\n"
+    },
+    {
+      "name": "self-kr",
+      "source": "custom:self-kr",
+      "policy": "🇰🇷 韩国节点",
+      "no_resolve": false,
+      "inline": ""
+    },
+    {
+      "name": "self-others",
+      "source": "custom:self-others",
+      "policy": "🌎 其他节点",
+      "no_resolve": false,
+      "inline": ""
+    },
+    {
+      "name": "self-flower",
+      "source": "custom:self-flower",
+      "policy": "🌸",
+      "no_resolve": false,
+      "inline": "DOMAIN-SUFFIX,arc.net\nDOMAIN-SUFFIX,yande.re\nDOMAIN-SUFFIX,donmai.us\nDOMAIN,firestore.googleapis.com\nDOMAIN-KEYWORD,nhentai\n"
+    },
+    {
+      "name": "self-lyrebird",
+      "source": "custom:self-lyrebird",
+      "policy": "🌸",
+      "no_resolve": false,
+      "inline": "DOMAIN-SUFFIX,arc.net\nDOMAIN-SUFFIX,yande.re\nDOMAIN-SUFFIX,donmai.us\nDOMAIN,firestore.googleapis.com\nDOMAIN-KEYWORD,nhentai\n"
+    },
+    {
+      "name": "PikPak-Download",
+      "source": "custom:PikPak-Download",
+      "policy": "DIRECT",
+      "no_resolve": true,
+      "inline": "AND,((DOMAIN-KEYWORD,dl-),(DOMAIN-KEYWORD,pikpak))"
+    },
+    {
+      "name": "PikPak",
+      "source": "custom:PikPak",
+      "policy": "🇨🇳 台湾节点",
+      "no_resolve": true,
+      "inline": "DOMAIN-KEYWORD,pikpak\nDOMAIN-SUFFIX,pikpak.io\nDOMAIN-SUFFIX,mypikpak.net\nDOMAIN-SUFFIX,mypikpak.com"
+    },
+    {
+      "name": "NaverTV",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/NaverTV/NaverTV.list",
+      "policy": "🇰🇷 韩国节点",
+      "no_resolve": true
+    },
+    {
+      "name": "Raycast-Parallels",
+      "source": "custom:Raycast-Parallels",
+      "policy": "🔰 节点选择",
+      "no_resolve": true,
+      "inline": "AND,((PROCESS-NAME,/Applications/Parallels Desktop.app/Contents/MacOS/prl_naptd),(DOMAIN,backend.raycast.com))"
+    },
+    {
+      "name": "Hentai",
+      "source": "custom:Hentai",
+      "policy": "🎩 H",
+      "no_resolve": true,
+      "inline": "DOMAIN-KEYWORD,hentai"
+    },
+    {
+      "name": "Gemini",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Gemini/Gemini.list",
+      "policy": "🤖 OpenAI",
+      "no_resolve": true
+    },
+    {
+      "name": "Gemini-Current",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind",
+      "format": "v2fly",
+      "policy": "🤖 OpenAI",
+      "no_resolve": true
+    },
+    {
+      "name": "OpenAI",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list",
+      "policy": "🤖 OpenAI",
+      "no_resolve": false,
+      "drop": [
+        "IP-ASN,20473",
+        "IP-CIDR,24.199.123.28/32",
+        "IP-CIDR,64.23.132.171/32",
+        "DOMAIN-SUFFIX,algolia.net",
+        "DOMAIN-SUFFIX,auth0.com",
+        "DOMAIN-SUFFIX,identrust.com",
+        "DOMAIN-SUFFIX,launchdarkly.com",
+        "DOMAIN-SUFFIX,observeit.net",
+        "DOMAIN-SUFFIX,segment.io",
+        "DOMAIN-SUFFIX,sentry.io",
+        "DOMAIN-SUFFIX,stripe.com"
+      ],
+      "add": [
+        "DOMAIN-SUFFIX,oaistatsig.com",
+        "DOMAIN-SUFFIX,openaimerge.com",
+        "DOMAIN-SUFFIX,sora.com",
+        "DOMAIN,auth0.openai.com",
+        "DOMAIN,js.stripe.com",
+        "DOMAIN,o207216.ingest.sentry.io",
+        "DOMAIN,o33249.ingest.sentry.io",
+        "DOMAIN,cdn.workos.com",
+        "DOMAIN,forwarder.workos.com",
+        "DOMAIN,frontend-apps-multi-region.workos.com",
+        "DOMAIN,images.workoscdn.com",
+        "DOMAIN,setup.workos.com",
+        "DOMAIN,workos.imgix.net"
+      ]
+    },
+    {
+      "name": "OpenAI-Current",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai",
+      "format": "v2fly",
+      "policy": "🤖 OpenAI",
+      "no_resolve": true
+    },
+    {
+      "name": "Unblocking",
+      "source": "https://raw.githubusercontent.com/chenyk1219/surge/release/Unblocking.list",
+      "policy": "🎯 全球直连",
+      "no_resolve": false
+    },
+    {
+      "name": "Apple_All_No_Resolve",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple_All_No_Resolve.list",
+      "policy": "🍎 APPLE",
+      "no_resolve": false
+    },
+    {
+      "name": "Hijacking",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Hijacking/Hijacking.list",
+      "policy": "⛔️ 禁止访问",
+      "no_resolve": false
+    },
+    {
+      "name": "AmazonCN",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AmazonCN/AmazonCN.list",
+      "policy": "🎯 全球直连",
+      "no_resolve": false
+    },
+    {
+      "name": "Cloudflarecn",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Cloudflarecn/Cloudflarecn.list",
+      "policy": "🎯 全球直连",
+      "no_resolve": false
+    },
+    {
+      "name": "Download",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Download/Download.list",
+      "policy": "🎯 全球直连",
+      "no_resolve": false
+    },
+    {
+      "name": "Google-Direct",
+      "source": "custom:reviewed-google-direct",
+      "policy": "🎯 全球直连",
+      "no_resolve": true,
+      "inline": "DOMAIN,dl.google.com\nDOMAIN,tools.google.com\nDOMAIN,crl.pki.goog\nDOMAIN,ocsp.pki.goog"
+    },
+    {
+      "name": "Google",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Google/Google.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": true
+    },
+    {
+      "name": "OneDrive",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OneDrive/OneDrive.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Microsoft",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Microsoft/Microsoft.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Amazon",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Amazon/Amazon.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Jetbrains",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Jetbrains/Jetbrains.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Telegram",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Telegram/Telegram.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Twitter",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list",
+      "policy": "🇺🇸 美国节点",
+      "no_resolve": false
+    },
+    {
+      "name": "GitHub",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "YouTube",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTube/YouTube.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "YouTubeMusic",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTubeMusic/YouTubeMusic.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Netflix",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "TikTok",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TikTok/TikTok.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Disney",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Disney/Disney.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Spotify",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Spotify/Spotify.list",
+      "policy": "🇺🇸 美国节点",
+      "no_resolve": true
+    },
+    {
+      "name": "Cloudflare",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Cloudflare/Cloudflare.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "GlobalMedia_All_No_Resolve",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GlobalMedia/GlobalMedia_All_No_Resolve.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Proxy_All_No_Resolve",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Proxy/Proxy_All_No_Resolve.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "OpenAI-Voice",
+      "source": "https://openai.com/chatgpt-voice.json",
+      "format": "openai-voice",
+      "policy": "🤖 OpenAI",
+      "no_resolve": true
+    },
+    {
+      "name": "Claude-Surge-IP",
+      "source": "custom:Claude-Surge-IP",
+      "policy": "🤖 OpenAI",
+      "no_resolve": false,
+      "inline": "# IP 段 / ASN 兜底\nIP-CIDR,160.79.104.0/21,no-resolve\nIP-CIDR6,2607:6bc0::/32,no-resolve\nIP-ASN,399358,no-resolve\n"
+    },
+    {
+      "name": "Lan",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Lan/Lan.list",
+      "policy": "🎯 全球直连",
+      "no_resolve": false
+    },
+    {
+      "name": "LocalAreaNetwork",
+      "source": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list",
+      "policy": "🎯 全球直连",
+      "no_resolve": false
+    },
+    {
+      "name": "ASN.China",
+      "source": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list",
+      "policy": "🎯 全球直连",
+      "no_resolve": false
+    },
+    {
+      "name": "AmazonIP",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AmazonIP/AmazonIP.list",
+      "policy": "🔰 节点选择",
+      "no_resolve": false
+    },
+    {
+      "name": "Japan-Fallback",
+      "source": "custom:Japan-Fallback",
+      "policy": "🇯🇵 SZB_日本节点",
+      "no_resolve": true,
+      "inline": "DOMAIN-SUFFIX,jp"
+    }
+  ],
+  "local_no_resolve": [
+    "IP-CIDR,192.168.0.114/32,\"💗 kks\",no-resolve",
+    "IP-CIDR,192.168.0.0/24,DEVICE:MIKUMAC,no-resolve",
+    "IP-CIDR,192.168.50.0/24,DIRECT,no-resolve",
+    "IP-CIDR,10.211.55.0/24,DEVICE:MIKUMAC,no-resolve",
+    "IP-CIDR,10.211.50.0/24,\"🌐 PD_NET\",no-resolve"
+  ],
+  "local_resolve": [
+    "IP-CIDR,192.168.0.0/24,DEVICE:MIKUMAC",
+    "IP-CIDR,192.168.50.0/24,DIRECT",
+    "IP-CIDR,10.211.55.0/24,DEVICE:MIKUMAC",
+    "IP-CIDR,10.211.50.0/24,\"🌐 PD_NET\"",
+    "IP-ASN,13335,\"☁️ Cloudflare\""
+  ],
+  "final": [
+    "GEOIP,CN,\"🎯 全球直连\"",
+    "FINAL,❄️ 默认"
+  ]
+}

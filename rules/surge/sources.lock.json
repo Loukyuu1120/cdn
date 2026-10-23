@@ -1,0 +1,673 @@
+{
+  "refreshed_at": "2026-10-24T01:29:59+08:00",
+  "sources": [
+    {
+      "name": "inline-early",
+      "source": "custom:inline-early",
+      "sha256": "f8e0e39289299f0e6c0aa42694fabdc5fedcc0f754514b169292e861fc3cceb0",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 2
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Blizzard",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Blizzard/Blizzard.list",
+      "sha256": "0dc94ced32415e1a3072b503f7a118831a0649990acdd76a33a326aaa630284a",
+      "upstream_updated": [
+        "# UPDATED: 2026-10-20 05:57:57"
+      ],
+      "counts": {
+        "domain": 39,
+        "ip/no-resolve": 23
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Claude-Surge-Domain",
+      "source": "custom:Claude-Surge-Domain",
+      "sha256": "ca6f5964a5d0ba5b945ffd4a1f6eb82931eebf5e03c6b7a8ad398c679796a90e",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 13
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Claude-Current",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/anthropic",
+      "sha256": "48597d05d9206b7c841be6872c7ca954685a416d7e61c9316c017ed5f28c7053",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 11
+      },
+      "exact_duplicates_removed": 8
+    },
+    {
+      "name": "SteamCN",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/SteamCN/SteamCN.list",
+      "sha256": "82c144434e9199c524d95caa8e3659c9f6f1de9fd23b223a58b5d3c821923936",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:15:09"
+      ],
+      "counts": {
+        "domain": 19
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "inline-flower",
+      "source": "custom:inline-flower",
+      "sha256": "a61d0ff2e51f692ab92e77203c94389353bda8664781eaaa53a93c953f5959db",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 2
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "self-reject",
+      "source": "custom:self-reject",
+      "sha256": "a12fe4180e407ea0e795eecd2bbdb723e619fe3c711f3e9ee99ba25ebec34c17",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 2
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "self-direct",
+      "source": "custom:self-direct",
+      "sha256": "d4fc8fca55b7c2bf265a1709c4ba3f5c3d7d18ef286ecf2174d7af08f5c03fc7",
+      "upstream_updated": [],
+      "counts": {
+        "ip/no-resolve": 4,
+        "domain": 8
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "self-proxy",
+      "source": "custom:self-proxy",
+      "sha256": "5840f5cced011ffed2aaeeab56ab9f404cd85fb5c5ad02fe0fb7da0acf274752",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 3
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "self-jp",
+      "source": "custom:self-jp",
+      "sha256": "b8e51a9462fd8e87e2ca4575c578b33235d4c016bd7b5daca342e5dc176bb97f",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 5
+      },
+      "exact_duplicates_removed": 1
+    },
+    {
+      "name": "self-hk",
+      "source": "custom:self-hk",
+      "sha256": "c84db5d79d28dcb4efc8b65db1b2d69df6e24d8fa6bbbb0bdc2dd7ff8c67d832",
+      "upstream_updated": [],
+      "counts": {},
+      "exact_duplicates_removed": 3
+    },
+    {
+      "name": "self-us",
+      "source": "custom:self-us",
+      "sha256": "2e3351f626b6d98bfbeb0c3c74402b19293b7524ff1b47f87bb28796707559db",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 5
+      },
+      "exact_duplicates_removed": 1
+    },
+    {
+      "name": "self-tw",
+      "source": "custom:self-tw",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_updated": [],
+      "counts": {},
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "self-sg",
+      "source": "custom:self-sg",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_updated": [],
+      "counts": {},
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "self-au",
+      "source": "custom:self-au",
+      "sha256": "3bbfb9bdb44fff38974650afa6babc3941b29eeff47ddc628e1a621bdad9d368",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 1
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "self-kr",
+      "source": "custom:self-kr",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_updated": [],
+      "counts": {},
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "self-others",
+      "source": "custom:self-others",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "upstream_updated": [],
+      "counts": {},
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "self-flower",
+      "source": "custom:self-flower",
+      "sha256": "dab524c9c419ff1d7fec476a6b1f9606ba3174b748a30120de7e0ca8bc9a7e39",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 4
+      },
+      "exact_duplicates_removed": 1
+    },
+    {
+      "name": "self-lyrebird",
+      "source": "custom:self-lyrebird",
+      "sha256": "dab524c9c419ff1d7fec476a6b1f9606ba3174b748a30120de7e0ca8bc9a7e39",
+      "upstream_updated": [],
+      "counts": {},
+      "exact_duplicates_removed": 5
+    },
+    {
+      "name": "PikPak-Download",
+      "source": "custom:PikPak-Download",
+      "sha256": "fa285be5d2b74ba7fd4c9520891913dcacecc24ea3afca145f673f2d674cb0f8",
+      "upstream_updated": [],
+      "counts": {
+        "other": 1
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "PikPak",
+      "source": "custom:PikPak",
+      "sha256": "8ed2f487bd4fcd9d4f556e4057d44b49bd9e83e761892fc14409063c6adb37bf",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 4
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "NaverTV",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/NaverTV/NaverTV.list",
+      "sha256": "b2b6c6c8c50821c2301cc8a7a025faa32b7841746ba8413e6aa4f014e039eacc",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:17:50"
+      ],
+      "counts": {
+        "domain": 2,
+        "other": 1
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Raycast-Parallels",
+      "source": "custom:Raycast-Parallels",
+      "sha256": "146ccd01826533a0b02bad7c4fd3f182fdf00af60e6a38bd760aef704757d629",
+      "upstream_updated": [],
+      "counts": {
+        "other": 1
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Hentai",
+      "source": "custom:Hentai",
+      "sha256": "e552a76dd471cbc2f4ee592fcb08541008cae2e77711a430ee12a251435eda38",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 1
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Gemini",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Gemini/Gemini.list",
+      "sha256": "db8f69154426dca76792ab80b3ad6b0e2d078ebe0e52e76faec1724245a4ec49",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:20:02"
+      ],
+      "counts": {
+        "domain": 13
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Gemini-Current",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/google-deepmind",
+      "sha256": "6a9195976e75c2b6adb255ec5cc4af6d8b66d0dd2a877437642deed6da244874",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 38
+      },
+      "exact_duplicates_removed": 8
+    },
+    {
+      "name": "OpenAI",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OpenAI/OpenAI.list",
+      "sha256": "6f4047cdbf6953cf5d9b38c4ccd6da7bc6f1acb91b7a87134f25d5b8f5d2408b",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:20:00"
+      ],
+      "counts": {
+        "domain": 37
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "OpenAI-Current",
+      "source": "https://raw.githubusercontent.com/v2fly/domain-list-community/master/data/openai",
+      "sha256": "ec1043e63c31bbef51efe13a3e2af29a3f66b8b4692f517d75a864cbc4a3d88d",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 11
+      },
+      "exact_duplicates_removed": 14
+    },
+    {
+      "name": "Unblocking",
+      "source": "https://raw.githubusercontent.com/chenyk1219/surge/release/Unblocking.list",
+      "sha256": "bfe67022f71733e6d76fb8930fc4f5ea8804ce41043159e928dcf21fdc6f2068",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 201
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Apple_All_No_Resolve",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Apple/Apple_All_No_Resolve.list",
+      "sha256": "2272ae3de7ffbcc2d2fae6f4fecef92a41141c27fe5583300d1f7662fa0b9baf",
+      "upstream_updated": [
+        "# UPDATED: 2026-10-20 05:57:59"
+      ],
+      "counts": {
+        "domain": 1567,
+        "ip/no-resolve": 13,
+        "other": 36
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Hijacking",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Hijacking/Hijacking.list",
+      "sha256": "47bffe4e8d4f56e736e43f1ed5f639f0b909591de09c5908df6cddad4b9e4e5b",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:15:02"
+      ],
+      "counts": {
+        "domain": 186,
+        "ip/no-resolve": 42
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "AmazonCN",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AmazonCN/AmazonCN.list",
+      "sha256": "af39782a0aa9d2e2fd87b6b6f1a236cd71518228a2dfcdfe1f55cacb5bf61e7c",
+      "upstream_updated": [
+        "# UPDATED: 2024-01-08 16:03:00"
+      ],
+      "counts": {
+        "domain": 47
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Cloudflarecn",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Cloudflarecn/Cloudflarecn.list",
+      "sha256": "dd116f47268dc813fd5be8271d030196cb9583507ba43a514882e7ff4c4ffaef",
+      "upstream_updated": [
+        "# UPDATED: 2024-01-08 16:02:53"
+      ],
+      "counts": {
+        "domain": 14
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Download",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Download/Download.list",
+      "sha256": "32bb1052491936ed42c1a7f2d783c1b711086541eedf2bb0f027c4c3106dfbf5",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:17:01"
+      ],
+      "counts": {
+        "domain": 6,
+        "other": 14
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Google-Direct",
+      "source": "custom:reviewed-google-direct",
+      "sha256": "f5a8057dce00bd0657fbc705612d781f8ae2c4f97fa998bd4b2b3c0a5e3767ff",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 4
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Google",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Google/Google.list",
+      "sha256": "4b08fd3ef47e2668d2a4bb79777773e2408394fdda60ac36014e1a4d3456ba6f",
+      "upstream_updated": [
+        "# UPDATED: 2026-05-12 02:38:11"
+      ],
+      "counts": {
+        "domain": 688,
+        "ip/no-resolve": 5,
+        "other": 8
+      },
+      "exact_duplicates_removed": 2
+    },
+    {
+      "name": "OneDrive",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OneDrive/OneDrive.list",
+      "sha256": "c13255b88e542f92ce26a8cca4367adcea81f9f04e00a41d03dc4869caa070ea",
+      "upstream_updated": [
+        "# UPDATED: 2026-01-26 02:06:39"
+      ],
+      "counts": {
+        "domain": 16,
+        "other": 2
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Microsoft",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Microsoft/Microsoft.list",
+      "sha256": "a2854b28dc9f903a64933c74fff5b50166e9bbebc70fdfce18c592f75793ff14",
+      "upstream_updated": [
+        "# UPDATED: 2025-12-08 02:06:20"
+      ],
+      "counts": {
+        "domain": 657,
+        "other": 3
+      },
+      "exact_duplicates_removed": 13
+    },
+    {
+      "name": "Amazon",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Amazon/Amazon.list",
+      "sha256": "f282c666dd8f4183c3451082a4d20a5da65dede1321c893a7862add1832ea5e7",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:16:56"
+      ],
+      "counts": {
+        "domain": 157,
+        "ip/no-resolve": 15,
+        "other": 4
+      },
+      "exact_duplicates_removed": 30
+    },
+    {
+      "name": "Jetbrains",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Jetbrains/Jetbrains.list",
+      "sha256": "6fe78152c27a6639d3ebf60be2618b07c74bda2d1eb4f7658205253d3b13d9c7",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:17:44"
+      ],
+      "counts": {
+        "domain": 14
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Telegram",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Telegram/Telegram.list",
+      "sha256": "3b375bee8b2ff16d6c955804a5a3638e6e8fdfcc58d209506a928bdd4cc9891a",
+      "upstream_updated": [
+        "# UPDATED: 2025-09-10 02:08:26"
+      ],
+      "counts": {
+        "domain": 25,
+        "ip/no-resolve": 10,
+        "asn/no-resolve": 5,
+        "other": 5
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Twitter",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list",
+      "sha256": "64c836f2431ca0d4728cc545bb74280ee50c886e346040012e6cdd2f3eee3f97",
+      "upstream_updated": [
+        "# UPDATED: 2025-09-28 02:08:26"
+      ],
+      "counts": {
+        "domain": 27,
+        "ip/no-resolve": 6
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "GitHub",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GitHub/GitHub.list",
+      "sha256": "ced8ab0ecda5775d04ec8ee6a57b282181108565331a6a1d85e9a26fee25d79b",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-12 02:06:19"
+      ],
+      "counts": {
+        "domain": 31
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "YouTube",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTube/YouTube.list",
+      "sha256": "42274e143447066e26e1ebbf21ae03ce6efb40827f41e2775a84fb16d390713d",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:15:09"
+      ],
+      "counts": {
+        "domain": 180,
+        "other": 7
+      },
+      "exact_duplicates_removed": 3
+    },
+    {
+      "name": "YouTubeMusic",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/YouTubeMusic/YouTubeMusic.list",
+      "sha256": "cb3ec1cb88951e9ef6da69a26662d1350c803d4f4628d0147ee95aa87e83b153",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:15:10"
+      ],
+      "counts": {
+        "domain": 1
+      },
+      "exact_duplicates_removed": 4
+    },
+    {
+      "name": "Netflix",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Netflix/Netflix.list",
+      "sha256": "aa03f015949e8f6f981d90a7d8b1acf7e88472ee48601632bd964b0bb740f8aa",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:16:54"
+      ],
+      "counts": {
+        "domain": 37,
+        "ip/no-resolve": 1119,
+        "other": 2
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "TikTok",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/TikTok/TikTok.list",
+      "sha256": "e61af08425f87c1bc81216364c0f8fffbfc0a9924aab89f133151f1ea56de6c2",
+      "upstream_updated": [
+        "# UPDATED: 2026-10-16 04:51:01"
+      ],
+      "counts": {
+        "domain": 34,
+        "other": 2
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Disney",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Disney/Disney.list",
+      "sha256": "d0cfd6aee89d9d3075aef9dfadd98a2a3c6a2dba487f5091c801d1bcd70e9884",
+      "upstream_updated": [
+        "# UPDATED: 2025-07-30 02:08:18"
+      ],
+      "counts": {
+        "domain": 172,
+        "other": 3
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Spotify",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Surge/Spotify/Spotify.list",
+      "sha256": "33bd52e8f23cda9374876259621c8fba21554035e20fa55daffbfcaee2109079",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:16:55"
+      ],
+      "counts": {
+        "domain": 27,
+        "ip/no-resolve": 2,
+        "other": 2
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Cloudflare",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Cloudflare/Cloudflare.list",
+      "sha256": "167324d60eabc110e16496a7b12f077ec0e66f7b00524a919af10d6065086db6",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:16:55"
+      ],
+      "counts": {
+        "domain": 29,
+        "ip/no-resolve": 22
+      },
+      "exact_duplicates_removed": 14
+    },
+    {
+      "name": "GlobalMedia_All_No_Resolve",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/GlobalMedia/GlobalMedia_All_No_Resolve.list",
+      "sha256": "cdad0ecd75c1d772f6492970a8ef60efcf4e0b6f12627766e78f2169bdbff122",
+      "upstream_updated": [
+        "# UPDATED: 2026-10-12 05:22:09"
+      ],
+      "counts": {
+        "domain": 896,
+        "ip/no-resolve": 860,
+        "other": 56
+      },
+      "exact_duplicates_removed": 523
+    },
+    {
+      "name": "Proxy_All_No_Resolve",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Proxy/Proxy_All_No_Resolve.list",
+      "sha256": "24837df765f7e91e341ade6cbe3e1e922bc138832cbeca73d8443e2546c25c72",
+      "upstream_updated": [
+        "# UPDATED: 2026-10-18 03:59:30"
+      ],
+      "counts": {
+        "domain": 6523,
+        "ip/no-resolve": 72,
+        "other": 6
+      },
+      "exact_duplicates_removed": 372
+    },
+    {
+      "name": "OpenAI-Voice",
+      "source": "https://openai.com/chatgpt-voice.json",
+      "sha256": "8f03f3c594165eeff009915c7e2beb4bdfb9d429fb1955c205e3b33ec781899a",
+      "upstream_updated": [],
+      "counts": {
+        "ip/no-resolve": 23
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Claude-Surge-IP",
+      "source": "custom:Claude-Surge-IP",
+      "sha256": "54e26f3bd962f20a58558101d3849bd97b97aebbe29db249b898af2027d36d2d",
+      "upstream_updated": [],
+      "counts": {
+        "ip/no-resolve": 2,
+        "asn/no-resolve": 1
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "Lan",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Lan/Lan.list",
+      "sha256": "65decf7849f37cbc66cff8e1155ea1d6344c748c6ead772db2f9e9c7e6a1d546",
+      "upstream_updated": [
+        "# UPDATED: 2026-10-20 05:59:47"
+      ],
+      "counts": {
+        "domain": 123,
+        "ip/no-resolve": 18
+      },
+      "exact_duplicates_removed": 1
+    },
+    {
+      "name": "LocalAreaNetwork",
+      "source": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/LocalAreaNetwork.list",
+      "sha256": "0789504d97d8f5b14513c529c61c06f4f862c5cfd20f7cb30bbcd38357e54468",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 7,
+        "ip/no-resolve": 4
+      },
+      "exact_duplicates_removed": 26
+    },
+    {
+      "name": "ASN.China",
+      "source": "https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list",
+      "sha256": "50f106604b9da0b0adc3f17f0d004dd129684ae95811ac29f13471332c8bcafa",
+      "upstream_updated": [],
+      "counts": {
+        "asn/resolve": 5076
+      },
+      "exact_duplicates_removed": 0
+    },
+    {
+      "name": "AmazonIP",
+      "source": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/AmazonIP/AmazonIP.list",
+      "sha256": "c82b2b6ba2d15f7748d6a8e61b50751a0beec858aa8aa88ed6e1d0caa3295dcd",
+      "upstream_updated": [
+        "# UPDATED: 2025-06-06 09:18:53"
+      ],
+      "counts": {
+        "ip/no-resolve": 1516
+      },
+      "exact_duplicates_removed": 5
+    },
+    {
+      "name": "Japan-Fallback",
+      "source": "custom:Japan-Fallback",
+      "sha256": "5097120f4064ea3ed8773d57e3173106be39fb114f13d91bb12918d912b10b62",
+      "upstream_updated": [],
+      "counts": {
+        "domain": 1
+      },
+      "exact_duplicates_removed": 0
+    }
+  ]
+}
