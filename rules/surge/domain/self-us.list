@@ -1,8 +1,12 @@
 # Generated from custom:self-us
-# Refreshed: 2026-10-24T01:29:59+08:00
-# Entries: 5
+# Refreshed: 2026-12-13T13:30:41+08:00
+# Entries: 9
 DOMAIN-SUFFIX,firestore.googleapis.com
 DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
 DOMAIN-SUFFIX,arc.net
 DOMAIN-SUFFIX,zed.dev
 DOMAIN-SUFFIX,soutubot.moe
+DOMAIN-SUFFIX,diabrowser.com
+DOMAIN-SUFFIX,diabrowser.ai
+DOMAIN-SUFFIX,diabrowser.engineering

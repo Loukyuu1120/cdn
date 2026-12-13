@@ -39,6 +39,8 @@ python scripts/check_surge_rules.py
 
 ## 主要策略调整
 
+- Arc / Dia：`self-us.list` 将 `arc.net`、`diabrowser.com`、`diabrowser.ai`、`diabrowser.engineering` 及所有子域名交给 `🇺🇸 美国节点`。这是已知域名覆盖，不是厂商提供的完整第三方依赖清单。Dia 域名参考 [v2fly](https://github.com/v2fly/domain-list-community/blob/master/data/category-ai-!cn) 和 [OverseasAI](https://github.com/viewer12/OverseasAI.list/blob/main/rule/Surge/OverseasAI/OverseasAI.list)。
+
 - Google 搜索、账号、API、reCAPTCHA、统计和推送等默认代理；Gemini 继续使用 AI 策略。
 - 仅将 `dl.google.com`、`tools.google.com`、`crl.pki.goog`、`ocsp.pki.goog` 精确域名作为 Google 直连例外，不放行整个 google.com、googleapis.com 或 pki.goog。
 - Google 下载/证书例外先于 Google 主列表；本机 HTTPS 观察只能证明当前路径可达，不能证明每台 Surge 设备、每个运营商都可直连。验证码选择代理是为了与 Google 登录流量保持一致出口。
