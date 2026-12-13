@@ -93,7 +93,7 @@
       "source": "custom:self-us",
       "policy": "🇺🇸 美国节点",
       "no_resolve": false,
-      "inline": "DOMAIN-SUFFIX,firestore.googleapis.com\nDOMAIN-SUFFIX,cursor.com\nDOMAIN-SUFFIX,cursor.sh\nDOMAIN-SUFFIX,arc.net\nDOMAIN-SUFFIX,zed.dev\nDOMAIN-SUFFIX,soutubot.moe\nDOMAIN-SUFFIX,diabrowser.com\nDOMAIN-SUFFIX,diabrowser.ai\nDOMAIN-SUFFIX,diabrowser.engineering\n"
+      "inline": "DOMAIN-SUFFIX,firestore.googleapis.com\nDOMAIN-SUFFIX,cursor.com\nDOMAIN-SUFFIX,cursor.sh\nDOMAIN-SUFFIX,arc.net\nDOMAIN-SUFFIX,zed.dev\nDOMAIN-SUFFIX,soutubot.moe\nDOMAIN-SUFFIX,diabrowser.com\nDOMAIN-SUFFIX,diabrowser.ai\nDOMAIN-SUFFIX,diabrowser.engineering\nDOMAIN,auth.atlassian.com\nDOMAIN,id.atlassian.com\nDOMAIN,api.atlassian.com\nDOMAIN,as.atlassian.com\nDOMAIN,xp.atlassian.com\nDOMAIN,api.segment.io\n"
     },
     {
       "name": "self-tw",
