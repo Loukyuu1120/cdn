@@ -86,7 +86,7 @@
       "source": "custom:self-hk",
       "policy": "🇭🇰 香港节点",
       "no_resolve": false,
-      "inline": "DOMAIN-SUFFIX,playstove.com\nDOMAIN-SUFFIX,dlsite.com\nDOMAIN-SUFFIX,dlsite.jp\n"
+      "inline": "DOMAIN-SUFFIX,playstove.com\nDOMAIN-SUFFIX,dlsite.com\nDOMAIN-SUFFIX,dlsite.jp\nDOMAIN-SUFFIX,hanime.tv\nDOMAIN-SUFFIX,hanime1.com\nDOMAIN-SUFFIX,hanime1.me\nDOMAIN-SUFFIX,hanimeone.me\n"
     },
     {
       "name": "self-us",
