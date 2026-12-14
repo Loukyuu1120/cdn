@@ -79,7 +79,7 @@
       "source": "custom:self-jp",
       "policy": "🇯🇵 日本节点",
       "no_resolve": false,
-      "inline": "DOMAIN-SUFFIX,playstove.com\nDOMAIN-SUFFIX,dlsite.com\nDOMAIN-SUFFIX,dlsite.jp\n\n\nDOMAIN-SUFFIX,dmm.co.jp\nDOMAIN,clientstream.launchdarkly.com\nDOMAIN-SUFFIX,dlsite.com"
+      "inline": "DOMAIN-SUFFIX,playstove.com\nDOMAIN-SUFFIX,dlsite.com\nDOMAIN-SUFFIX,dlsite.jp\n\n\nDOMAIN-SUFFIX,dmm.co.jp\nDOMAIN,clientstream.launchdarkly.com\nDOMAIN-SUFFIX,dlsite.com\nDOMAIN-SUFFIX,getchu.com"
     },
     {
       "name": "self-hk",
