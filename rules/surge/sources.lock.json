@@ -118,13 +118,13 @@
     {
       "name": "self-us",
       "source": "custom:self-us",
-      "sha256": "ae8a13f566ffd038a136db1da27842e94fac408e486b7c1f4846f30eba89cd56",
+      "sha256": "370b7b9ec090f7f11931f8d1ef51bc085eb8c113f72305dd519d572742bb9aa0",
       "upstream_updated": [],
       "counts": {
-        "domain": 15
+        "domain": 16
       },
       "exact_duplicates_removed": 1,
-      "refreshed_at": "2026-12-13T15:57:44+08:00"
+      "refreshed_at": "2026-12-24T21:10:37+08:00"
     },
     {
       "name": "self-tw",

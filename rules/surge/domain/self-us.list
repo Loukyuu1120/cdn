@@ -1,6 +1,6 @@
 # Generated from custom:self-us
-# Refreshed: 2026-12-13T15:57:44+08:00
-# Entries: 15
+# Refreshed: 2026-12-24T21:10:37+08:00
+# Entries: 16
 DOMAIN-SUFFIX,firestore.googleapis.com
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
@@ -16,3 +16,4 @@ DOMAIN,api.atlassian.com
 DOMAIN,as.atlassian.com
 DOMAIN,xp.atlassian.com
 DOMAIN,api.segment.io
+DOMAIN-SUFFIX,cloakbrowser.dev
