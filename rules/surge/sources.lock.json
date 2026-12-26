@@ -110,10 +110,13 @@
     {
       "name": "self-hk",
       "source": "custom:self-hk",
-      "sha256": "c84db5d79d28dcb4efc8b65db1b2d69df6e24d8fa6bbbb0bdc2dd7ff8c67d832",
+      "sha256": "bc4bb7ae144d3ba0fc65e7de7aa672c68af81b46d44c4743ceb694a4899e473e",
       "upstream_updated": [],
-      "counts": {},
-      "exact_duplicates_removed": 3
+      "counts": {
+        "domain": 5
+      },
+      "exact_duplicates_removed": 3,
+      "refreshed_at": "2026-12-26T22:21:01+08:00"
     },
     {
       "name": "self-us",
