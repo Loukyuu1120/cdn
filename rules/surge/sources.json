@@ -65,7 +65,7 @@
       "source": "custom:self-direct",
       "policy": "🎯 全球直连",
       "no_resolve": false,
-      "inline": "IP-CIDR,149.104.12.86/32,no-resolve\nDOMAIN-SUFFIX,snapcraftcontent.com\nDOMAIN,ap-cn01.emby.bangumi.ca\nDOMAIN,cdn.2580852.xyz\nDOMAIN-SUFFIX,dandanplay.net\nDOMAIN,hmian.sharepoint.com\nDOMAIN,light-slit.akamaized.net\nDOMAIN-SUFFIX,zenithgrid.co\nIP-CIDR,154.219.98.61/32,no-resolve\n\nDOMAIN-SUFFIX,nxonearth.com\nIP-CIDR,154.193.217.65/32,no-resolve\nIP-CIDR,161.129.35.81/32,no-resolve"
+      "inline": "IP-CIDR,149.104.12.86/32,no-resolve\nDOMAIN-SUFFIX,snapcraftcontent.com\nDOMAIN,ap-cn01.emby.bangumi.ca\nDOMAIN,cdn.2580852.xyz\nDOMAIN-SUFFIX,dandanplay.net\nDOMAIN,hmian.sharepoint.com\nDOMAIN,light-slit.akamaized.net\nDOMAIN-SUFFIX,zenithgrid.co\nIP-CIDR,154.219.98.61/32,no-resolve\n\nDOMAIN-SUFFIX,nxonearth.com\nIP-CIDR,154.193.217.65/32,no-resolve\nIP-CIDR,161.129.35.81/32,no-resolve\nDOMAIN,controlplane.tailscale.com"
     },
     {
       "name": "self-proxy",
